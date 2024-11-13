@@ -14,4 +14,14 @@ To use this flow you must update the action "HTTP - Create Bearer Token" and add
 
 ![Screenshot 2024-11-13 165043](https://github.com/user-attachments/assets/37c4c08d-ee04-4e87-a5c1-43f778067854)
 
+The output of the Bearer token request is parsed in the "Parse JSON - Bearer" step and these are used in the "HTTP - Post to Bluesky". This is all configured with the steps before so this does not need updating. However, if you are changing the flow to not use the compose step(s), you can update the message directly in the JSON here, in the "Text" property.
+
+![{99EEAC78-F863-4160-ACE3-3543BC916872}](https://github.com/user-attachments/assets/9f4ff4c6-faf9-428a-9674-92e14dca3f8e)
+
+## Flow - Bluesky Post text only
+
+![{5F49BF72-B8A3-4711-8EE0-E9C71DE9CD1B}](https://github.com/user-attachments/assets/d0f03fa2-8d9d-4f71-9c9a-7964e4ce27f5)
+
+![{DF7F4247-9FE5-46C0-8F6C-D9D454292C65}](https://github.com/user-attachments/assets/1078cd99-2fa5-475c-87dd-7fec57bfc372)
+
 
