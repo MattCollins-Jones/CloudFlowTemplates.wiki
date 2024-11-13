@@ -1,6 +1,6 @@
 # Bluesky
 
-Bluesky is a social media platform, allowing people to post short messages with links and images. 
+Bluesky is a social media platform, allowing people to post short messages with links and images. You can download the solution files from the [repository](https://github.com/MattCollins-Jones/CloudFlowTemplates/releases).
 
 ![image](https://github.com/user-attachments/assets/71200b18-3e79-4211-adcf-6313af53e07e)
 
