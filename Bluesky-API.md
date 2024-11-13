@@ -2,6 +2,9 @@
 
 Bluesky is a social media platform, allowing people to post short messages with links and images. 
 
+![image](https://github.com/user-attachments/assets/71200b18-3e79-4211-adcf-6313af53e07e)
+
+
 ## Flow - Bluesky Post text only
 This template shows how to post to Bluesky with text only. The manual trigger is there for demo purposes, you can remove this and replace it with another trigger such as triggering from a Canvas App.
 
