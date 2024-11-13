@@ -18,7 +18,7 @@ The output of the Bearer token request is parsed in the "Parse JSON - Bearer" st
 
 ![{99EEAC78-F863-4160-ACE3-3543BC916872}](https://github.com/user-attachments/assets/9f4ff4c6-faf9-428a-9674-92e14dca3f8e)
 
-## Flow - Bluesky Post text only
+## BlueSky Post with Link
 
 ![{5F49BF72-B8A3-4711-8EE0-E9C71DE9CD1B}](https://github.com/user-attachments/assets/d0f03fa2-8d9d-4f71-9c9a-7964e4ce27f5)
 
