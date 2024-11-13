@@ -1,3 +1,6 @@
-# Outlook - Check if meeting clashes with Lunch
+# Outlook
+This wiki contains instructions for configuring the outlook flow templates.
 
-# Button - Create Temp Meeting
+## Outlook - Check if meeting clashes with Lunch
+
+## Button - Create Temp Meeting
