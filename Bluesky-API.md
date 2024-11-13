@@ -31,13 +31,16 @@ The following 3 Compose blocks detail the full text to post, the URL to post and
 
 The StartIndexURL compose block contains a formula to find the starting position of text to hyperlink
 
+
 ![image](https://github.com/user-attachments/assets/7591df81-dbd8-4d67-8ea3-27cb1140bafd)
 
 The EndIndexURL compose block contains a formula to find the end position of the text to hyperlink. Both this and the Start Index are used by the API call to place the URL in the correct place.
 
+
 ![image](https://github.com/user-attachments/assets/8e58dd2d-e84e-4a3d-982d-f7ce7e3f354a)
 
 This is the complete API syntax for posting with a URL.
+
 
 ![{DF7F4247-9FE5-46C0-8F6C-D9D454292C65}](https://github.com/user-attachments/assets/1078cd99-2fa5-475c-87dd-7fec57bfc372)
 
