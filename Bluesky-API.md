@@ -19,8 +19,25 @@ The output of the Bearer token request is parsed in the "Parse JSON - Bearer" st
 ![{99EEAC78-F863-4160-ACE3-3543BC916872}](https://github.com/user-attachments/assets/9f4ff4c6-faf9-428a-9674-92e14dca3f8e)
 
 ## BlueSky Post with Link
+This template shows how to post to Bluesky with text and a link. The manual trigger is there for demo purposes, you can remove this and replace it with another trigger such as triggering it from a new YouTube video being published or a blog article.
+
+It is broken down with Compose blocks to make it easier to update, these can be replaced with the content written directly to the HTTP actions.
 
 ![{5F49BF72-B8A3-4711-8EE0-E9C71DE9CD1B}](https://github.com/user-attachments/assets/d0f03fa2-8d9d-4f71-9c9a-7964e4ce27f5)
+
+The following 3 Compose blocks detail the full text to post, the URL to post and the text to replace with the URL. Bluesky supports hyperlinks, so you can either provide the text you want to add the URL to, or you can provide the full URL again and it will hyperlink the full URL.
+
+![image](https://github.com/user-attachments/assets/21f40b6d-861f-497a-9512-fc246af5f7c6)
+
+The StartIndexURL compose block contains a formula to find the starting position of text to hyperlink
+
+![image](https://github.com/user-attachments/assets/7591df81-dbd8-4d67-8ea3-27cb1140bafd)
+
+The EndIndexURL compose block contains a formula to find the end position of the text to hyperlink. Both this and the Start Index are used by the API call to place the URL in the correct place.
+
+![image](https://github.com/user-attachments/assets/8e58dd2d-e84e-4a3d-982d-f7ce7e3f354a)
+
+This is the complete API syntax for posting with a URL.
 
 ![{DF7F4247-9FE5-46C0-8F6C-D9D454292C65}](https://github.com/user-attachments/assets/1078cd99-2fa5-475c-87dd-7fec57bfc372)
 
