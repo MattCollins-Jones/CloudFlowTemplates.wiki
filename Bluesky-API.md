@@ -48,3 +48,23 @@ This is the complete API syntax for posting with a URL.
 ![{DF7F4247-9FE5-46C0-8F6C-D9D454292C65}](https://github.com/user-attachments/assets/1078cd99-2fa5-475c-87dd-7fec57bfc372)
 
 
+## BlueSky Post with image and alt text
+This template shows how to post to Bluesky with text, an image with alt text. The manual trigger is there for demo purposes, you can remove this and replace it with another trigger such as triggering it from a list of data.
+
+![image](https://github.com/user-attachments/assets/d0ea0ca2-1f2b-4729-84e6-c8289149c9ff)
+
+To upload an image you need to upload it to Bluesky as a "blob". In this template, it takes the file content from a OneDrive for Business file/image, but this could be a SharePoint document library or other sources. Pass the file content to the API call in the model and change the content type in the header to be the content type of the file.
+
+![image](https://github.com/user-attachments/assets/bdb3367b-263f-4ec0-84fb-ed460aff11d7)
+
+Parsing the response from the "blob" API call gives you access to all the data required for using this "blob" for a post.
+
+![image](https://github.com/user-attachments/assets/56093d7a-d27d-4278-bb24-e84a7e3cdf45)
+
+The API call for the post accounts for multiple images as it's an array. In this instance, the template just has a single image, but you can combine multiple images for this array in the same format.
+
+![image](https://github.com/user-attachments/assets/15ac63d7-40b7-4b83-ab6e-90815f8ec7ac)
+
+
+
+
